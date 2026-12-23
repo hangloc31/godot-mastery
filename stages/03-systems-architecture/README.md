@@ -20,6 +20,7 @@
 4. **Save / Load & UI Architecture**:
    - So sánh `ConfigFile`, `JSON`, và `ResourceSaver` (kèm bảo mật dữ liệu save).
    - Responsive UI với `Theme`, `StyleBoxFlat`, `GridContainer`, hỗ trợ điều hướng bằng bàn phím & tay cầm (`focus_neighbor`).
+   - Tận dụng **Control Offset Transforms** (Godot 4.7+) cho animation UI mượt mà và **Control Node Sound Effects** (Godot 4.8) để gắn âm thanh tương tác trực tiếp cho nút bấm.
 
 ---
 

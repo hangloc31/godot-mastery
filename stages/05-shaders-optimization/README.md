@@ -11,6 +11,7 @@
 1. **Godot Shading Language (GSL)**:
    - `shader_type canvas_item` (2D): Hit Flash, 2D Outline, Dissolve bằng Noise Texture, Scrolling Background, Screen-space Vignette/CRT.
    - `shader_type spatial` (3D): Stylized Water, Fresnel Rim Light, Wind Sway cho cây cỏ, Triplanar Mapping.
+   - Tận dụng **Inline Shader Previews** (Godot 4.7+) để kiểm tra và debug từng bước tính toán shader ngay trong Editor.
 2. **Profiling & Tối ưu Hiệu năng**:
    - Đọc **Godot Profiler**, **Visual Profiler** và **Monitors** (FPS, Draw Calls, Physics Time, Video RAM).
    - **Object Pooling** cho đạn / hiệu ứng số lượng lớn thay vì `instantiate()`/`queue_free()` liên tục.

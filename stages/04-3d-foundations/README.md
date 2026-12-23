@@ -16,7 +16,8 @@
    - Third-Person Camera với `SpringArm3D` (tự động thu gần khi vướng tường) & `InputEventMouseMotion` (`Input.MOUSE_MODE_CAPTURED`).
 3. **Greyboxing, Lighting & Environment**:
    - Dựng map thử nghiệm nhanh bằng **CSG Nodes** (`CSGBox3D`, `CSGCombiner3D`) và `GridMap`.
-   - `DirectionalLight3D`, `WorldEnvironment` (Procedural Sky, Fog, Glow/Bloom, SSAO, SDFGI/LightmapGI).
+   - `DirectionalLight3D`, `AreaLight3D` (Godot 4.7+ cho ánh sáng phẳng mềm), `WorldEnvironment` (Procedural Sky, Fog, Glow/Bloom, SSAO, SDFGI/LightmapGI).
+   - Hiệu ứng VFX 3D tích hợp sẵn với `Trail3D` (Godot 4.8) cho vệt kiếm, đạn hoặc phép thuật.
 4. **3D Navigation & Animation**:
    - `NavigationRegion3D` + `NavigationAgent3D` cho Enemy tìm đường né chướng ngại vật.
    - Import model `.glb`/`.gltf` từ Blender, dựng `AnimationTree` với StateMachine & BlendSpace2D.

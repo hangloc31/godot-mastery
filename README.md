@@ -17,7 +17,7 @@ Monorepo học tập, thực hành và xây dựng hệ thống kiến thức l�
 
 ## Yêu cầu Cài đặt
 
-1. Tải **Godot Engine 4.3+** (khuyến nghị bản ổn định mới nhất **Godot 4.4+ Standard**, không cần bản .NET) tại [godotengine.org](https://godotengine.org/download).
+1. Tải **Godot Engine 4.8** (bản Standard GDScript, không cần bản .NET) tại [godotengine.org](https://godotengine.org/download).
 2. Clone hoặc mở repo này trên máy.
 3. Để mở một Mini-Project: mở **Godot Project Manager** → bấm **Import** → chọn file `project.godot` trong thư mục dự án của giai đoạn tương ứng (ví dụ: `stages/01-2d-foundations/project/project.godot`) → bấm **F5** để chạy thử.
 

@@ -72,9 +72,10 @@ Tin vui: **Godot cực kỳ thân thiện với Git** vì gần như mọi file 
 
 ### Những quy tắc vàng:
 1. **Luôn ignore `.godot/`**: Thư mục `.godot/` chỉ chứa cache import và shader cache — Godot tự tái tạo 100% khi bạn mở project. Đã được cấu hình sẵn trong `.gitignore` gốc của repo.
-2. **Đóng hoặc lưu Scene trước khi `git checkout` / `git pull`**: Tránh việc Godot Editor ghi đè lại file cũ đang mở trong RAM lên bản mới vừa pull về.
-3. **Commit theo từng tính năng nhỏ (Atomic Commits)**: Ví dụ:
+2. **Luôn commit các file `.uid` (Godot 4.4+)**: Godot 4.4–4.8 tự tạo file `.gd.uid` (và `.uid` cho tài nguyên) để giữ ID định danh cố định. Hãy **commit các file `.uid` này lên Git** — nhờ chúng bạn có thể di chuyển hoặc đổi tên file mà không làm hỏng tham chiếu trong Scene.
+3. **Đóng hoặc lưu Scene trước khi `git checkout` / `git pull`**: Tránh việc Godot Editor ghi đè lại file cũ đang mở trong RAM lên bản mới vừa pull về.
+4. **Commit theo từng tính năng nhỏ (Atomic Commits)**: Ví dụ:
    - `feat(stage-01): add player 8-way movement`
    - `feat(stage-01): add hazard spawner and collision`
    - `feat(stage-01): add dash mechanic with cooldown`
-4. **Không đổi tên / di chuyển file ngoài Godot Editor** nếu đã có `.tscn` tham chiếu tới nó: hãy di chuyển trực tiếp trong **FileSystem Dock** của Godot để engine tự cập nhật `res://` và `uid://` references.
+5. **Không đổi tên / di chuyển file ngoài Godot Editor** nếu đã có `.tscn` tham chiếu tới nó: hãy di chuyển trực tiếp trong **FileSystem Dock** của Godot để engine tự cập nhật `res://` và `uid://` references.

@@ -18,7 +18,7 @@
 
 ## Cài đặt nhanh trước khi bắt đầu
 
-1. Tải **Godot 4.3+** (khuyến nghị **Godot 4.4+ Standard** — bản nhẹ ~60MB, giải nén chạy ngay, không cần .NET SDK) tại [godotengine.org](https://godotengine.org/download).
+1. Tải **Godot 4.8 Standard** (bản nhẹ, giải nén chạy ngay, không cần .NET SDK) tại [godotengine.org](https://godotengine.org/download).
 2. Khi mở Godot Editor lần đầu, hãy bật ngay 2 tuỳ chọn giúp code sạch hơn tại **Editor → Editor Settings**:
    - `Text Editor → Completion → Add Type Hints`: **On** (tự động sinh type hint khi autocomplete).
    - `Text Editor → Behavior → Navigation → Smooth Scrolling`: **On**.

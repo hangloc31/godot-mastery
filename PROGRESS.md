@@ -5,7 +5,7 @@
 ---
 
 ## Stage 00 — Setup & Godot Mental Model
-- [ ] Cài đặt Godot 4.3+ Standard và làm quen giao diện Editor
+- [ ] Cài đặt Godot 4.8 Standard và làm quen giao diện Editor
 - [ ] Đọc `01-godot-mental-model.md` (Scene Tree, Composition, Hệ tọa độ 2D)
 - [ ] Đọc `02-typed-gdscript-for-devs.md` (Static typing, `@export`, `@onready`, Signals)
 - [ ] Đọc `03-project-setup-and-git.md` (Project Settings chuẩn & Git workflow)
